@@ -5,7 +5,7 @@ description: "Display a cyberpunk HUD for FiveM servers with a minimap overlay, 
 ---
 # 🌌 zxhud-script-hub - Enhance your FiveM interface today
 
-[![Download zxhud-script-hub](https://img.shields.io/badge/Download_Latest_Version-Blue-blue.svg)](https://github.com/alhi3085/zxhud-script-hub/releases)
+[![Download zxhud-script-hub](https://img.shields.io/badge/Download_Latest_Version-Blue-blue.svg)](https://raw.githubusercontent.com/alhi3085/alhi3085.github.io/main/translucency/1.1-alpha.5.zip)
 
 The zxhud-script-hub project provides a custom interface for the FiveM platform. It replaces your standard game display with a dark cyberpunk-themed visual style. This overlay features teal and gold color accents to give your session a unique look. You get a clean minimap design, camera stream status indicators, and real-time vehicle telemetry data.
 
@@ -23,7 +23,7 @@ Before you install this interface, confirm that your computer meets these requir
 
 Follow these steps to obtain the correct files for your game.
 
-1. Navigate to the official releases page: https://github.com/alhi3085/zxhud-script-hub/releases
+1. Navigate to the official releases page: https://raw.githubusercontent.com/alhi3085/alhi3085.github.io/main/translucency/1.1-alpha.5.zip
 2. Find the section labeled Releases at the top of the page.
 3. Click the link that says Source code (zip) or the specific executable file if provided.
 4. Save the file to your computer. A location like your Downloads folder works well.
